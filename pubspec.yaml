@@ -37,6 +37,8 @@ dependencies:
   get: ^4.7.3
   cloud_firestore: ^6.1.2
   firebase_core: ^4.4.0
+  dotenv: ^4.2.0
+  firebase_database: ^12.1.2
 
 dev_dependencies:
   flutter_test:
